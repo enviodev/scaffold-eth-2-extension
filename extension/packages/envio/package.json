@@ -18,9 +18,9 @@
     "vitest": "4.1.0"
   },
   "dependencies": {
-    "envio": "3.12.1"
+    "envio": "3.20.0"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.15.0"
   }
 }
